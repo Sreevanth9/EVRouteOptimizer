@@ -1,0 +1,16 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+#map {
+    height: 100vh; /* Ensures the map takes up the full viewport height */
+    width: 100%;   /* Ensures the map takes up the full viewport width */
+}

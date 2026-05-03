@@ -1,0 +1,109 @@
+{
+  "stations": [
+      {
+          "name": "Station 1",
+          "latitude": 12.9716,
+          "longitude": 77.5946,
+          "ports_available": 5,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 2",
+          "latitude": 12.9612,
+          "longitude": 77.6031,
+          "ports_available": 3,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 3",
+          "latitude": 12.9485,
+          "longitude": 77.5745,
+          "ports_available": 4,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 4",
+          "latitude": 12.9888,
+          "longitude": 77.6919,
+          "ports_available": 2,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 5",
+          "latitude": 12.9368,
+          "longitude": 77.6101,
+          "ports_available": 6,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 6",
+          "latitude": 12.84643,
+          "longitude": 77.65876,
+          "ports_available": 6,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 7",
+          "latitude": 12.87254,
+          "longitude": 77.58181,
+          "ports_available": 0,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 8",
+          "latitude": 12.88077,
+          "longitude": 77.43836,
+          "ports_available": 8,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 9",
+          "latitude": 12.86103,
+          "longitude": 77.78591,
+          "ports_available": 4,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 10",
+          "latitude": 12.71084,
+          "longitude": 77.69856,
+          "ports_available": 3,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 11",
+          "latitude": 12.71129,
+          "longitude": 77.70044,
+          "ports_available": 5,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 12",
+          "latitude": 12.97013,
+          "longitude": 77.74559,
+          "ports_available": 2,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 13",
+          "latitude": 13.10398,
+          "longitude": 77.38122,
+          "ports_available": 6,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 14",
+          "latitude": 13.02640,
+          "longitude": 77.53520,
+          "ports_available": 4,
+          "city": "Bangalore"
+      },
+      {
+          "name": "Station 15",
+          "latitude": 13.00188,
+          "longitude": 77.58567,
+          "ports_available": 3,
+          "city": "Bangalore"
+      }
+  ]
+}
